@@ -40,3 +40,7 @@ Welcome to the first project wiki!
  * HTML
  * HTTP
 
+### 컨벤션
+
+- 변수명 및 함수명 해당 언어 컨벤션 따를 것
+(파이썬 snake_case, 자바스크립트 camelCase)
